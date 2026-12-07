@@ -1,0 +1,17 @@
+# Note: don't use cvParameters here since this file is included in salt
+
+sub y by y.cv18;
+sub yacute by yacute.cv18;
+sub ycircumflex by ycircumflex.cv18;
+sub ydieresis by ydieresis.cv18;
+sub ydieresis.ss07 by ydieresis.cv18.ss07;
+sub ydotaccent by ydotaccent.cv18;
+sub ydotaccent.ss07 by ydotaccent.cv18.ss07;
+sub ydotbelow by ydotbelow.cv18;
+sub ydotbelow.ss07 by ydotbelow.cv18.ss07;
+sub ygrave by ygrave.cv18;
+sub yhookabove by yhookabove.cv18;
+sub yogonek by yogonek.cv18;
+sub yring by yring.cv18;
+sub ytilde by ytilde.cv18;
+sub uni0233 by uni0233.cv18;

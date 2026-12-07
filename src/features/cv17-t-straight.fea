@@ -1,0 +1,16 @@
+# Note: don't use cvParameters here since this file is included in salt
+
+sub t by t.cv17;
+sub tbar by tbar.cv17;
+sub tpalatalhook by tpalatalhook.cv17;
+sub tcedilla by tcedilla.cv17;
+sub tcaron by tcaron.cv17;
+sub tcommaaccent by tcommaaccent.cv17;
+sub tdotaccent by tdotaccent.cv17;
+sub tdotaccent.ss07 by tdotaccent.cv17.ss07;
+sub tdotbelow by tdotbelow.cv17;
+sub tdotbelow.ss07 by tdotbelow.cv17.ss07;
+sub tlinebelow by tlinebelow.cv17;
+sub tcircumflexbelow by tcircumflexbelow.cv17;
+sub tdieresis by tdieresis.cv17;
+sub tdieresis.ss07 by tdieresis.cv17.ss07;

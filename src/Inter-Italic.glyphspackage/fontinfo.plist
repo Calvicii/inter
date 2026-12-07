@@ -3092,6 +3092,7 @@ include(features/cv10-g-spur.fea);
 include(features/cv12-compact-f.fea);
 include(features/cv13-compact-t.fea);
 include(features/cv14-germandbls.fea);
+include(features/cv18-y-straight.fea);
 ";
 tag = salt;
 },
@@ -3537,6 +3538,18 @@ code = "cvParameters { FeatUILabelNameID { name \"Simplified tabular one\"; }; }
 include(features/cv15-one_tf.fea);
 ";
 tag = cv15;
+},
+{
+code = "cvParameters { FeatUILabelNameID { name \"Straight lower-case t\"; }; };
+include(features/cv17-t-straight.fea);
+";
+tag = cv17;
+},
+{
+code = "cvParameters { FeatUILabelNameID { name \"Straight-tailed lower-case y\"; }; };
+include(features/cv18-y-straight.fea);
+";
+tag = cv18;
 }
 );
 fontMaster = (
